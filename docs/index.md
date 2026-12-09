@@ -61,28 +61,28 @@ hide:
 
 <div class="grid cards" markdown>
 
--   :material-minecraft: **Minecraft 1.20.1**
+-   **Minecraft 1.20.1**
 
     ---
 
     Dual-loader releases for both **Fabric** and **Forge** from one repository.
 
--   :material-server-network: **Multiplayer Ready**
+-   **Multiplayer ready**
 
     ---
 
     Required on **both client and dedicated server**; oxygen, fuel, and flight are server-authoritative.
 
--   :material-cube-outline: **Cube Branding**
+-   **Cube branding**
 
     ---
 
-    Every destination icon and planet globe is a crisp **cube** (with Earth Orbit's satellite as the sole exception).
+    Destination icons and planet globes are crisp **cubes** (Earth Orbit’s satellite is the sole exception).
 
--   :material-scale-balance: **License**
+-   **License**
 
     ---
 
-    Released under [CC-BY-NC-ND-4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). Source on [GitHub](https://github.com/Galacticube-Labs/Galacticube).
+    [CC-BY-NC-ND-4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). Source on [GitHub](https://github.com/Galacticube-Labs/Galacticube).
 
 </div>

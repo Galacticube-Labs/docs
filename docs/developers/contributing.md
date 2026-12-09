@@ -35,7 +35,7 @@ All public documentation is **English-only**.
 
 ```bash
 pip install -r requirements.txt
-mkdocs serve
+zensical serve
 ```
 
-Preview locally at `http://127.0.0.1:8000/`, then open a PR against `main` in `Galacticube-Labs/docs`.
+Preview locally, then open a PR against `main` in `Galacticube-Labs/docs`.
