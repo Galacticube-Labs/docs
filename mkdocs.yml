@@ -1,0 +1,102 @@
+site_name: Galacticube Docs
+site_description: Документация мода Galacticube 2 — космос, ракеты, аддоны
+site_author: Galacticube Labs
+site_url: https://galacticube-labs.github.io/docs/
+
+repo_name: Galacticube-Labs/docs
+repo_url: https://github.com/Galacticube-Labs/docs
+edit_uri: edit/main/docs/
+
+copyright: Copyright &copy; Galacticube Labs — CC-BY-NC-ND-4.0
+
+theme:
+  name: material
+  language: ru
+  palette:
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: light blue
+      toggle:
+        icon: material/brightness-4
+        name: Светлая тема
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/brightness-7
+        name: Тёмная тема
+  font:
+    text: Inter
+    code: JetBrains Mono
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.action.edit
+    - toc.follow
+  icon:
+    repo: fontawesome/brands/github
+  # logo: assets/logo.png
+  # favicon: assets/favicon.png
+
+plugins:
+  - search:
+      lang:
+        - ru
+        - en
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/Galacticube-Labs
+      name: GitHub
+    - icon: material/package-variant
+      link: https://modrinth.com/mod/galacticube
+      name: Modrinth
+nav:
+  - Главная: index.md
+  - Старт:
+      - Установка: getting-started/install.md
+      - Первый полёт: getting-started/first-flight.md
+  - Геймплей:
+      - Ракеты: gameplay/rockets.md
+      - Галактическая карта: gameplay/galactic-map.md
+      - Скафандры и кислород: gameplay/suits.md
+      - Планетарный ровер: gameplay/rover.md
+  - Миры:
+      - Обзор: worlds/overview.md
+      - Система Солнца: worlds/sol.md
+  - Аддоны:
+      - Обзор API: addon/overview.md
+      - Справочник API: addon/api.md
+  - Проект:
+      - Changelog: changelog.md
+      - Вклад: contributing.md
