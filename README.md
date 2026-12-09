@@ -4,30 +4,25 @@ Public documentation for [Galacticube 2](https://github.com/Galacticube-Labs/Gal
 
 **Site:** https://galacticube-labs.github.io/docs/
 
-Built with **[Zensical](https://zensical.org/)** (reads `mkdocs.yml`). Public pages are **English-only**.
+Built with **[Zensical](https://zensical.org/)** (`theme.variant: modern`). Public pages are **English-only**.
 
 ## Local
 
 ```bash
 python -m venv .venv
-# Windows:
 .venv\Scripts\activate
 pip install -r requirements.txt
 zensical serve
 ```
 
-Build:
-
 ```bash
 zensical build --clean
 ```
 
-Output: `site/`.
-
 ## Deploy
 
-Push to `main` → `.github/workflows/deploy.yml` → GitHub Pages (`zensical build --clean`).
+Push to `main` → GitHub Actions → Pages.
 
-## Style
+## Design
 
-Calm dark slate — cube destination icons, no neon glow. Matches the mod’s space UI without cyber accents.
+Zensical **modern** theme with calm orbital styling: soft atmosphere, Sora headings, light/dark/system toggle — no neon glow.

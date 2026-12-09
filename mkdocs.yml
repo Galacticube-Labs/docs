@@ -1,5 +1,5 @@
 site_name: Galacticube Wiki
-site_description: Official Galacticube 2 documentation — Survival spaceflight guide for players & Addon API for developers
+site_description: Official Galacticube 2 documentation — Survival spaceflight for players & Addon API for developers
 site_author: Galacticube Labs
 site_url: https://galacticube-labs.github.io/docs/
 
@@ -15,13 +15,9 @@ theme:
   language: en
   logo: assets/planet_earth.png
   favicon: assets/favicon.png
-  palette:
-    scheme: slate
-    primary: blue grey
-    accent: blue
   font:
-    text: Inter
-    code: IBM Plex Mono
+    text: Plus Jakarta Sans
+    code: JetBrains Mono
   features:
     - navigation.instant
     - navigation.tracking
@@ -38,6 +34,28 @@ theme:
     - toc.follow
   icon:
     repo: fontawesome/brands/github
+  palette:
+    # System preference first
+    - media: "(prefers-color-scheme)"
+      toggle:
+        icon: lucide/sun-moon
+        name: Switch to light mode
+    # Light
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: lucide/sun
+        name: Switch to dark mode
+    # Dark
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: lucide/moon
+        name: Switch to system preference
 
 plugins:
   - search:
