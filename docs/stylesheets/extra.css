@@ -1,36 +1,41 @@
-/* Galacticube docs — match in-mod galactic map / HUD energy (not brandbook) */
+/* Galacticube Wiki — In-mod Galactic Map & Space HUD aesthetic */
 
 :root {
   --gc-bg: #03050c;
-  --gc-panel: #040814;
-  --gc-panel-2: #0a1220;
-  --gc-border: #004477;
+  --gc-panel: #050a18;
+  --gc-panel-2: #0a1428;
+  --gc-border: rgba(0, 170, 255, 0.30);
+  --gc-border-strong: rgba(0, 170, 255, 0.65);
   --gc-accent: #00aaff;
-  --gc-accent-dim: #0088cc;
-  --gc-glow: rgba(0, 170, 255, 0.22);
+  --gc-accent-soft: rgba(0, 170, 255, 0.10);
+  --gc-glow: rgba(0, 170, 255, 0.24);
+  --gc-here: #00ff99;
+  --gc-here-soft: rgba(0, 255, 153, 0.10);
+  --gc-route: #bb77ff;
+  --gc-route-soft: rgba(187, 119, 255, 0.10);
+  --gc-danger: #ff5566;
   --gc-text: #e8eef5;
   --gc-muted: #8a95a5;
-  --gc-route: #bb77ff;
-  --gc-here: #00ff99;
-  --gc-danger: #ff5566;
-  --gc-grid: rgba(0, 170, 255, 0.07);
+  --gc-grid: rgba(0, 170, 255, 0.055);
 }
 
 [data-md-color-scheme="slate"] {
   --md-default-fg-color: var(--gc-text);
   --md-default-fg-color--light: var(--gc-muted);
-  --md-default-fg-color--lighter: #5a6575;
+  --md-default-fg-color--lighter: #5a6678;
   --md-default-bg-color: var(--gc-bg);
   --md-default-bg-color--light: var(--gc-panel);
   --md-default-bg-color--lighter: var(--gc-panel-2);
-  --md-primary-fg-color: #061018;
-  --md-primary-fg-color--light: #0a1a28;
+  --md-primary-fg-color: #040814;
+  --md-primary-fg-color--light: #081226;
   --md-accent-fg-color: var(--gc-accent);
   --md-typeset-a-color: var(--gc-accent);
-  --md-code-bg-color: #070e1a;
-  --md-code-fg-color: #b8d4ee;
+  --md-code-bg-color: #060d1c;
+  --md-code-fg-color: #c2dcf5;
   --md-footer-bg-color: #02040a;
-  --md-footer-bg-color--dark: #010208;
+  --md-footer-bg-color--dark: #010207;
+  --md-text-font: "Inter", system-ui, sans-serif;
+  --md-code-font: "IBM Plex Mono", ui-monospace, monospace;
 }
 
 html {
@@ -38,9 +43,11 @@ html {
 }
 
 body {
+  font-family: "Inter", system-ui, sans-serif;
   background:
-    linear-gradient(180deg, rgba(8, 26, 56, 0.35) 0%, transparent 28%),
-    linear-gradient(0deg, rgba(20, 8, 38, 0.25) 0%, transparent 30%),
+    radial-gradient(circle at 18% 12%, rgba(0, 170, 255, 0.10) 0%, transparent 38%),
+    radial-gradient(circle at 84% 22%, rgba(187, 119, 255, 0.09) 0%, transparent 36%),
+    radial-gradient(circle at 50% 92%, rgba(0, 255, 153, 0.05) 0%, transparent 40%),
     repeating-linear-gradient(
       90deg,
       transparent,
@@ -56,33 +63,61 @@ body {
       var(--gc-grid) 48px
     ),
     var(--gc-bg) !important;
+  background-attachment: fixed !important;
 }
 
+/* Crisp pixel-art rendering for mod cube icons */
+.md-header__button.md-logo img,
+.gc-pixel {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+.md-header__button.md-logo img {
+  width: 24px;
+  height: 24px;
+  border: 1px solid rgba(0, 170, 255, 0.45);
+  box-shadow: 0 0 10px var(--gc-glow);
+}
+
+/* Header & Tabs */
 .md-header {
-  background: rgba(3, 5, 12, 0.92) !important;
-  border-bottom: 1px solid rgba(0, 170, 255, 0.28);
-  box-shadow: 0 0 24px var(--gc-glow);
-  backdrop-filter: blur(8px);
+  background: rgba(3, 5, 12, 0.88) !important;
+  border-bottom: 1px solid rgba(0, 170, 255, 0.25);
+  box-shadow: 0 4px 28px rgba(0, 170, 255, 0.12);
+  backdrop-filter: blur(12px);
 }
 
 .md-tabs {
-  background: rgba(4, 8, 20, 0.95) !important;
-  border-bottom: 1px solid rgba(0, 136, 204, 0.25);
+  background: rgba(4, 8, 20, 0.92) !important;
+  border-bottom: 1px solid rgba(0, 136, 204, 0.28);
+  backdrop-filter: blur(10px);
+}
+
+.md-tabs__link {
+  font-family: "Orbitron", sans-serif;
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  opacity: 0.78;
 }
 
 .md-tabs__link--active,
 .md-tabs__link:hover {
   color: var(--gc-accent) !important;
+  opacity: 1;
 }
 
 .md-header__topic .md-ellipsis,
 .md-header__title {
   font-family: "Orbitron", ui-sans-serif, system-ui, sans-serif;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
-  font-size: 0.78rem;
+  font-size: 0.80rem;
+  font-weight: 700;
 }
 
+/* Headings */
 .md-typeset h1,
 .md-typeset h2,
 .md-typeset h3 {
@@ -94,19 +129,14 @@ body {
 
 .md-typeset h1 {
   border-bottom: 1px solid rgba(0, 170, 255, 0.35);
-  padding-bottom: 0.35em;
-  text-shadow: 0 0 18px var(--gc-glow);
+  padding-bottom: 0.4em;
+  text-shadow: 0 0 22px var(--gc-glow);
 }
 
 .md-typeset h2 {
   border-left: 3px solid var(--gc-accent);
-  padding-left: 0.55em;
-}
-
-.md-typeset code,
-.md-typeset pre,
-.md-typeset kbd {
-  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  padding-left: 0.6em;
+  margin-top: 2em;
 }
 
 .md-typeset a {
@@ -114,29 +144,220 @@ body {
 }
 
 .md-typeset a:hover {
-  color: #66ccff;
+  color: #66d4ff;
 }
 
-/* Cards like map destination tiles */
+/* Hero Banner on Home */
+.gc-hero {
+  position: relative;
+  padding: 2.2rem 2rem 2rem;
+  margin: 0.5rem 0 2rem;
+  background:
+    linear-gradient(135deg, rgba(8, 22, 48, 0.92) 0%, rgba(5, 10, 24, 0.96) 55%, rgba(22, 10, 42, 0.92) 100%);
+  border: 1px solid var(--gc-border-strong);
+  box-shadow:
+    inset 1px 1px 0 rgba(255, 255, 255, 0.08),
+    inset -1px -1px 0 rgba(0, 0, 0, 0.55),
+    0 0 40px rgba(0, 170, 255, 0.14);
+}
+
+.gc-hero-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.gc-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: "Orbitron", sans-serif;
+  font-size: 0.65rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gc-here);
+  border: 1px solid rgba(0, 255, 153, 0.45);
+  padding: 0.35em 0.75em;
+  background: var(--gc-here-soft);
+  box-shadow: 0 0 16px rgba(0, 255, 153, 0.14);
+}
+
+.gc-cubes {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.gc-cubes img {
+  width: 28px;
+  height: 28px;
+  image-rendering: pixelated;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.gc-cubes img:hover {
+  transform: translateY(-3px) scale(1.12);
+  box-shadow: 0 0 14px var(--gc-glow);
+}
+
+.gc-hero h1 {
+  border: none !important;
+  padding: 0 !important;
+  margin: 0 0 0.6rem !important;
+  font-size: 2.05rem;
+  letter-spacing: 0.04em;
+}
+
+.gc-hero-lead {
+  color: #b7c5d8;
+  font-size: 0.96rem;
+  line-height: 1.65;
+  max-width: 62ch;
+  margin: 0 0 1.4rem;
+}
+
+.gc-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.gc-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.65rem 1.2rem;
+  font-family: "Orbitron", sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none !important;
+  border: 1px solid var(--gc-accent);
+  color: #ffffff !important;
+  background: rgba(0, 170, 255, 0.18);
+  box-shadow: inset 1px 1px 0 rgba(255, 255, 255, 0.14), 0 0 18px rgba(0, 170, 255, 0.18);
+  transition: all 0.16s ease;
+}
+
+.gc-btn:hover {
+  background: rgba(0, 170, 255, 0.34);
+  box-shadow: 0 0 26px var(--gc-glow);
+  transform: translateY(-1px);
+}
+
+.gc-btn--dev {
+  border-color: var(--gc-route);
+  background: rgba(187, 119, 255, 0.15);
+  box-shadow: inset 1px 1px 0 rgba(255, 255, 255, 0.12), 0 0 18px rgba(187, 119, 255, 0.16);
+}
+
+.gc-btn--dev:hover {
+  background: rgba(187, 119, 255, 0.30);
+  box-shadow: 0 0 26px rgba(187, 119, 255, 0.30);
+}
+
+/* Split Role Portals (Players vs Developers) */
+.gc-split {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.1rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.gc-portal {
+  padding: 1.4rem 1.5rem;
+  background: rgba(5, 10, 24, 0.92);
+  border: 1px solid var(--gc-border);
+  box-shadow: inset 1px 1px 0 rgba(255, 255, 255, 0.06);
+  transition: border-color 0.18s ease, box-shadow 0.18s ease, transform 0.18s ease;
+}
+
+.gc-portal:hover {
+  transform: translateY(-2px);
+}
+
+.gc-portal--player {
+  border-top: 3px solid var(--gc-here);
+}
+
+.gc-portal--player:hover {
+  border-color: var(--gc-here);
+  box-shadow: 0 0 28px rgba(0, 255, 153, 0.14);
+}
+
+.gc-portal--dev {
+  border-top: 3px solid var(--gc-route);
+}
+
+.gc-portal--dev:hover {
+  border-color: var(--gc-route);
+  box-shadow: 0 0 28px rgba(187, 119, 255, 0.16);
+}
+
+.gc-portal-tag {
+  display: inline-block;
+  font-family: "Orbitron", sans-serif;
+  font-size: 0.62rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 0.22em 0.6em;
+  margin-bottom: 0.7rem;
+}
+
+.gc-portal--player .gc-portal-tag {
+  color: var(--gc-here);
+  background: var(--gc-here-soft);
+  border: 1px solid rgba(0, 255, 153, 0.35);
+}
+
+.gc-portal--dev .gc-portal-tag {
+  color: var(--gc-route);
+  background: var(--gc-route-soft);
+  border: 1px solid rgba(187, 119, 255, 0.35);
+}
+
+.gc-portal h3 {
+  margin-top: 0 !important;
+  margin-bottom: 0.5rem !important;
+  font-size: 1.05rem;
+}
+
+.gc-portal ul {
+  margin: 0.75rem 0 0 !important;
+  padding-left: 1.15rem !important;
+}
+
+/* Cards (cube-bevel sharp corners) */
 .md-typeset .grid.cards > ul > li,
 .md-typeset .grid.cards > ol > li {
-  background: rgba(4, 8, 20, 0.92);
-  border: 1px solid rgba(0, 136, 204, 0.45);
+  background: rgba(5, 10, 24, 0.92);
+  border: 1px solid rgba(0, 136, 204, 0.42);
   border-radius: 0 !important;
-  box-shadow: inset 0 0 0 1px rgba(0, 170, 255, 0.08), 0 0 20px rgba(0, 170, 255, 0.06);
+  box-shadow:
+    inset 1px 1px 0 rgba(255, 255, 255, 0.06),
+    0 4px 20px rgba(0, 0, 0, 0.35);
+  transition: border-color 0.16s ease, box-shadow 0.16s ease, transform 0.16s ease;
 }
 
 .md-typeset .grid.cards > ul > li:hover,
 .md-typeset .grid.cards > ol > li:hover {
   border-color: var(--gc-accent);
-  box-shadow: 0 0 28px var(--gc-glow);
+  box-shadow: 0 0 26px var(--gc-glow);
+  transform: translateY(-2px);
 }
 
+/* Admonitions & Code */
 .md-typeset .admonition,
 .md-typeset details {
   border-radius: 0 !important;
-  border-color: rgba(0, 170, 255, 0.4);
-  background: rgba(7, 14, 26, 0.95);
+  border-color: rgba(0, 170, 255, 0.42);
+  background: rgba(6, 13, 28, 0.94);
+  box-shadow: inset 1px 1px 0 rgba(255, 255, 255, 0.05);
 }
 
 .md-typeset .admonition.tip,
@@ -146,51 +367,39 @@ body {
 
 .md-typeset .admonition.warning,
 .md-typeset details.warning {
-  border-color: rgba(255, 85, 102, 0.5);
+  border-color: rgba(255, 85, 102, 0.52);
 }
 
+.md-typeset pre > code {
+  border: 1px solid rgba(0, 136, 204, 0.28);
+}
+
+/* Tables */
 .md-typeset table:not([class]) {
-  border: 1px solid rgba(0, 136, 204, 0.4);
+  border: 1px solid rgba(0, 136, 204, 0.38);
   border-radius: 0;
-  background: rgba(4, 8, 20, 0.8);
+  background: rgba(5, 10, 24, 0.86);
 }
 
 .md-typeset table:not([class]) th {
-  background: rgba(0, 136, 204, 0.18);
+  background: rgba(0, 136, 204, 0.16);
   color: var(--gc-accent);
   font-family: "Orbitron", sans-serif;
-  font-size: 0.72rem;
-  letter-spacing: 0.04em;
+  font-size: 0.70rem;
+  letter-spacing: 0.05em;
   text-transform: uppercase;
 }
 
 .md-typeset table:not([class]) td {
-  border-top-color: rgba(0, 100, 150, 0.25);
+  border-top-color: rgba(0, 100, 150, 0.22);
 }
 
-.md-sidebar {
-  background: transparent;
-}
-
+/* Sidebar & Footer */
 .md-nav__link--active {
   color: var(--gc-accent) !important;
+  font-weight: 600;
 }
 
 .md-footer {
-  border-top: 1px solid rgba(0, 170, 255, 0.2);
-}
-
-/* Cube badge on home */
-.gc-badge {
-  display: inline-block;
-  font-family: "Orbitron", sans-serif;
-  font-size: 0.65rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--gc-accent);
-  border: 1px solid rgba(0, 170, 255, 0.55);
-  padding: 0.35em 0.7em;
-  margin-bottom: 1rem;
-  background: rgba(0, 170, 255, 0.08);
-  box-shadow: 0 0 16px var(--gc-glow);
+  border-top: 1px solid rgba(0, 170, 255, 0.22);
 }

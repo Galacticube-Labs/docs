@@ -1,5 +1,5 @@
-site_name: Galacticube Docs
-site_description: Galacticube 2 documentation — space travel, rockets, addon API
+site_name: Galacticube Wiki
+site_description: Official Galacticube 2 documentation — Survival spaceflight guide for players & Addon API for developers
 site_author: Galacticube Labs
 site_url: https://galacticube-labs.github.io/docs/
 
@@ -13,6 +13,8 @@ theme:
   name: material
   custom_dir: overrides
   language: en
+  logo: assets/planet_earth.png
+  favicon: assets/favicon.png
   palette:
     scheme: slate
     primary: black
@@ -22,7 +24,9 @@ theme:
     - navigation.instant
     - navigation.tracking
     - navigation.tabs
+    - navigation.tabs.sticky
     - navigation.sections
+    - navigation.expand
     - navigation.top
     - navigation.footer
     - search.suggest
@@ -72,20 +76,16 @@ extra:
 
 nav:
   - Home: index.md
-  - Getting started:
-      - Install: getting-started/install.md
-      - First flight: getting-started/first-flight.md
-  - Gameplay:
-      - Rockets: gameplay/rockets.md
-      - Galactic map: gameplay/galactic-map.md
-      - Suits & oxygen: gameplay/suits.md
-      - Planetary rover: gameplay/rover.md
-  - Worlds:
-      - Overview: worlds/overview.md
-      - Sol system: worlds/sol.md
-  - Addons:
-      - API overview: addon/overview.md
-      - API reference: addon/api.md
-  - Project:
-      - Changelog: changelog.md
-      - Contributing: contributing.md
+  - For Players:
+      - Installation: players/install.md
+      - Survival Guide — First Flight: players/survival-guide.md
+      - Rockets (Mk I–IV): players/rockets.md
+      - Suits, Oxygen & Bases: players/suits-and-survival.md
+      - Galactic Map: players/galactic-map.md
+      - Worlds & Systems: players/worlds.md
+      - Rover & Planet Globes: players/rover-and-globes.md
+  - For Developers:
+      - Addon Quickstart: developers/addon-quickstart.md
+      - Addon API Reference: developers/addon-api.md
+      - Building & Contributing: developers/contributing.md
+  - Changelog: changelog.md
