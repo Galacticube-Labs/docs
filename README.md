@@ -4,7 +4,10 @@ Public documentation for [Galacticube 2](https://github.com/Galacticube-Labs/Gal
 
 **Site:** https://galacticube-labs.github.io/docs/
 
-Built with **[Zensical](https://zensical.org/)** (`theme.variant: modern`). Public pages are **English-only**.
+Built with **[Zensical](https://zensical.org/)** as the static-site engine (`theme.variant: modern`).  
+Visual design is **original Galacticube** house styling (cube bevel panels, hull steel) — not a copy of another docs brand.
+
+Public pages are **English-only**.
 
 ## Local
 
@@ -22,7 +25,3 @@ zensical build --clean
 ## Deploy
 
 Push to `main` → GitHub Actions → Pages.
-
-## Design
-
-Zensical **modern** theme with calm orbital styling: soft atmosphere, Sora headings, light/dark/system toggle — no neon glow.

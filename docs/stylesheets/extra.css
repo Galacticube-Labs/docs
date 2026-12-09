@@ -1,126 +1,106 @@
-/* Galacticube Wiki — Zensical modern · calm orbital studio (2026) */
+/*
+  Galacticube Wiki — original house look
+  Cube identity + quiet vacuum panels. Not a clone of any other docs brand.
+*/
 
 :root {
-  --gc-radius: 14px;
-  --gc-radius-sm: 10px;
-  --gc-ink: #10151e;
-  --gc-paper: #f4f6fa;
-  --gc-steel: #4d6d92;
-  --gc-steel-soft: #6f8db0;
-  --gc-player: #3f8f73;
-  --gc-dev: #6d6296;
-  --gc-shadow: 0 18px 48px rgba(16, 21, 30, 0.10);
-  --gc-shadow-soft: 0 8px 24px rgba(16, 21, 30, 0.06);
-  --md-primary-fg-color: #3f5f86;
-  --md-primary-fg-color--light: #6f8db0;
-  --md-primary-fg-color--dark: #2a4464;
-  --md-accent-fg-color: #4d6d92;
-  --md-typeset-a-color: #3f5f86;
+  /* Brand: cool hull steel + landing cube edge (house palette), never warm amber docs kits */
+  --gc-hull: #7a8799;
+  --gc-hull-bright: #a8b4c4;
+  --gc-void: #0b0f14;
+  --gc-panel: #121820;
+  --gc-panel-2: #171f2a;
+  --gc-seam: rgba(168, 180, 196, 0.14);
+  --gc-player: #5d9e86;
+  --gc-dev: #7d8eb5;
+  --gc-radius: 4px; /* cube-ish, not soft SaaS pills */
+
+  --md-primary-fg-color: #5b7ea3;
+  --md-primary-fg-color--light: #7f9dbd;
+  --md-primary-fg-color--dark: #3e5d7e;
+  --md-accent-fg-color: #6b8faf;
+  --md-typeset-a-color: #5b7ea3;
 }
 
 [data-md-color-scheme="slate"] {
-  --md-hue: 214;
-  --md-default-bg-color: #0c1017;
-  --md-default-bg-color--light: #121821;
-  --md-default-bg-color--lighter: #171e29;
-  --md-default-fg-color: #e8edf5;
-  --md-default-fg-color--light: #a7b3c5;
-  --md-default-fg-color--lighter: #7d8a9d;
-  --md-primary-fg-color: #8eaccb;
-  --md-primary-fg-color--light: #b5c9de;
-  --md-primary-fg-color--dark: #6f8db0;
-  --md-accent-fg-color: #9bb6d0;
-  --md-typeset-a-color: #9bb6d0;
-  --md-code-bg-color: #141b26;
-  --md-footer-bg-color: #090c12;
-  --md-footer-bg-color--dark: #07090e;
-  --gc-shadow: 0 22px 56px rgba(0, 0, 0, 0.38);
-  --gc-shadow-soft: 0 10px 28px rgba(0, 0, 0, 0.28);
+  --md-hue: 212;
+  --md-default-bg-color: var(--gc-void);
+  --md-default-bg-color--light: var(--gc-panel);
+  --md-default-bg-color--lighter: var(--gc-panel-2);
+  --md-default-fg-color: #e4e9f0;
+  --md-default-fg-color--light: #9aa6b6;
+  --md-default-fg-color--lighter: #6f7c8d;
+  --md-primary-fg-color: #8eacc8;
+  --md-primary-fg-color--light: #b4c7da;
+  --md-primary-fg-color--dark: #6f8fad;
+  --md-accent-fg-color: #97b3cd;
+  --md-typeset-a-color: #97b3cd;
+  --md-code-bg-color: #0f141c;
+  --md-footer-bg-color: #080b10;
+  --md-footer-bg-color--dark: #06080c;
 }
 
-/* Atmosphere */
+/* Quiet vacuum field — soft depth, no glow grids */
 body {
   background:
-    radial-gradient(1200px 520px at 12% -8%, rgba(77, 109, 146, 0.16), transparent 60%),
-    radial-gradient(900px 480px at 92% 0%, rgba(109, 98, 150, 0.10), transparent 55%),
+    radial-gradient(900px 420px at 10% -5%, rgba(91, 126, 163, 0.09), transparent 55%),
+    radial-gradient(700px 380px at 95% 5%, rgba(93, 158, 134, 0.05), transparent 50%),
     var(--md-default-bg-color) !important;
   background-attachment: fixed !important;
 }
 
-[data-md-color-scheme="slate"] body {
+[data-md-color-scheme="default"] body {
   background:
-    radial-gradient(1100px 520px at 8% -10%, rgba(110, 145, 185, 0.14), transparent 58%),
-    radial-gradient(900px 460px at 100% 0%, rgba(90, 80, 130, 0.12), transparent 52%),
+    radial-gradient(900px 420px at 8% -8%, rgba(91, 126, 163, 0.08), transparent 55%),
     var(--md-default-bg-color) !important;
-  background-attachment: fixed !important;
 }
 
-/* Typography */
-.md-typeset,
-.md-nav,
-.md-header,
-.md-tabs {
-  font-feature-settings: "ss01" on, "cv11" on;
-}
-
+/* Type: Space Grotesk for titles = cube/mech, DM Sans body via theme */
 .md-typeset h1,
 .md-typeset h2,
 .md-typeset h3,
 .md-header__topic,
-.md-ellipsis {
-  font-family: "Sora", "Plus Jakarta Sans", system-ui, sans-serif;
-  letter-spacing: -0.025em;
+.md-tabs__link {
+  font-family: "Space Grotesk", "DM Sans", system-ui, sans-serif;
+  letter-spacing: -0.02em;
 }
 
 .md-typeset h1 {
   font-weight: 700;
-  font-size: clamp(1.7rem, 2.4vw, 2.15rem);
+  font-size: clamp(1.65rem, 2.2vw, 2.05rem);
   border: none;
-  margin-bottom: 0.65em;
+  margin-bottom: 0.55em;
 }
 
 .md-typeset h2 {
   font-weight: 650;
+  margin-top: 2em;
+  padding: 0 0 0.35em;
   border-left: none;
-  padding-left: 0;
-  margin-top: 2.1em;
-  padding-bottom: 0.25em;
-  border-bottom: 1px solid color-mix(in srgb, var(--md-default-fg-color) 10%, transparent);
-}
-
-.md-typeset h3 {
-  font-weight: 600;
+  border-bottom: 1px solid var(--gc-seam);
 }
 
 .md-typeset {
-  font-size: 0.78rem;
-  line-height: 1.72;
+  line-height: 1.7;
 }
 
-.md-typeset a {
-  text-underline-offset: 0.18em;
-}
-
-/* Header / tabs */
+/* Chrome */
 .md-header {
-  background: color-mix(in srgb, var(--md-default-bg-color) 82%, transparent) !important;
-  border-bottom: 1px solid color-mix(in srgb, var(--md-default-fg-color) 8%, transparent);
+  background: color-mix(in srgb, var(--md-default-bg-color) 90%, transparent) !important;
+  border-bottom: 1px solid var(--gc-seam);
   box-shadow: none !important;
-  backdrop-filter: blur(14px) saturate(1.15);
+  backdrop-filter: blur(10px);
 }
 
 .md-tabs {
-  background: color-mix(in srgb, var(--md-default-bg-color) 88%, transparent) !important;
-  border-bottom: 1px solid color-mix(in srgb, var(--md-default-fg-color) 7%, transparent);
-  backdrop-filter: blur(12px);
+  background: color-mix(in srgb, var(--md-default-bg-color) 92%, transparent) !important;
+  border-bottom: 1px solid var(--gc-seam);
 }
 
 .md-tabs__link {
-  font-family: "Sora", sans-serif;
-  font-size: 0.68rem;
+  font-size: 0.72rem;
   font-weight: 600;
-  letter-spacing: 0.01em;
-  opacity: 0.72;
+  opacity: 0.7;
 }
 
 .md-tabs__link--active,
@@ -130,94 +110,70 @@ body {
 }
 
 .md-header__button.md-logo img {
-  width: 26px;
-  height: 26px;
+  width: 24px;
+  height: 24px;
   image-rendering: pixelated;
-  border-radius: 7px;
-  border: 1px solid color-mix(in srgb, var(--md-default-fg-color) 12%, transparent);
-  box-shadow: var(--gc-shadow-soft);
+  border-radius: 2px; /* square cube tile */
+  border: 1px solid var(--gc-seam);
 }
 
-/* Content surface */
-.md-content {
-  max-width: 52rem;
-}
-
+/* Content blocks — plate / bevel language */
 .md-typeset .admonition,
-.md-typeset details {
-  border-radius: var(--gc-radius-sm) !important;
-  border-width: 1px;
-  border-color: color-mix(in srgb, var(--md-default-fg-color) 12%, transparent);
-  background: color-mix(in srgb, var(--md-default-bg-color--light) 88%, transparent);
-  box-shadow: var(--gc-shadow-soft);
+.md-typeset details,
+.md-typeset table:not([class]),
+.md-typeset .grid.cards > ul > li,
+.md-typeset .grid.cards > ol > li {
+  border-radius: var(--gc-radius) !important;
+  border: 1px solid var(--gc-seam);
+  background: color-mix(in srgb, var(--md-default-bg-color--light) 94%, transparent);
+  box-shadow:
+    inset 1px 1px 0 rgba(255, 255, 255, 0.04),
+    inset -1px -1px 0 rgba(0, 0, 0, 0.18);
 }
 
-.md-typeset table:not([class]) {
-  border-radius: var(--gc-radius-sm);
-  overflow: hidden;
-  border: 1px solid color-mix(in srgb, var(--md-default-fg-color) 10%, transparent);
-  background: color-mix(in srgb, var(--md-default-bg-color--light) 90%, transparent);
-  box-shadow: var(--gc-shadow-soft);
+.md-typeset .grid.cards > ul > li:hover,
+.md-typeset .grid.cards > ol > li:hover {
+  border-color: color-mix(in srgb, var(--md-primary-fg-color) 35%, transparent);
 }
 
 .md-typeset table:not([class]) th {
-  background: color-mix(in srgb, var(--md-primary-fg-color) 10%, transparent);
+  background: color-mix(in srgb, var(--md-primary-fg-color) 9%, transparent);
   color: var(--md-primary-fg-color);
-  font-family: "Sora", sans-serif;
+  font-family: "Space Grotesk", sans-serif;
   font-size: 0.68rem;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.05em;
   text-transform: uppercase;
   font-weight: 650;
 }
 
 .md-typeset pre > code {
-  border-radius: var(--gc-radius-sm);
-  border: 1px solid color-mix(in srgb, var(--md-default-fg-color) 8%, transparent);
+  border-radius: var(--gc-radius);
+  border: 1px solid var(--gc-seam);
 }
 
-.md-typeset .grid.cards > ul > li,
-.md-typeset .grid.cards > ol > li {
-  border-radius: var(--gc-radius) !important;
-  border: 1px solid color-mix(in srgb, var(--md-default-fg-color) 10%, transparent);
-  background: color-mix(in srgb, var(--md-default-bg-color--light) 92%, transparent);
-  box-shadow: var(--gc-shadow-soft);
-  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
-}
-
-.md-typeset .grid.cards > ul > li:hover,
-.md-typeset .grid.cards > ol > li:hover {
-  transform: translateY(-2px);
-  border-color: color-mix(in srgb, var(--md-primary-fg-color) 35%, transparent);
-  box-shadow: var(--gc-shadow);
-}
-
-/* —— Home hero —— */
+/* —— Home: launch pad hero —— */
 .gc-hero {
   position: relative;
   overflow: hidden;
-  padding: clamp(1.6rem, 3vw, 2.4rem);
-  margin: 0.2rem 0 1.8rem;
-  border-radius: calc(var(--gc-radius) + 4px);
-  border: 1px solid color-mix(in srgb, var(--md-default-fg-color) 10%, transparent);
-  background:
-    linear-gradient(145deg,
-      color-mix(in srgb, var(--md-default-bg-color--light) 96%, #4d6d92 4%) 0%,
-      color-mix(in srgb, var(--md-default-bg-color) 94%, transparent) 55%,
-      color-mix(in srgb, var(--md-default-bg-color--lighter) 90%, #6d6296 6%) 100%);
-  box-shadow: var(--gc-shadow);
+  margin: 0.15rem 0 1.65rem;
+  padding: clamp(1.4rem, 2.6vw, 2.1rem);
+  border: 1px solid var(--gc-seam);
+  border-radius: var(--gc-radius);
+  background: var(--md-default-bg-color--light);
+  box-shadow:
+    inset 1px 1px 0 rgba(255, 255, 255, 0.05),
+    inset -1px -1px 0 rgba(0, 0, 0, 0.22);
 }
 
-.gc-hero::before {
+.gc-hero::after {
+  /* 1px cube bevel edge, not a glow */
   content: "";
   position: absolute;
-  inset: 0;
-  background-image:
-    linear-gradient(color-mix(in srgb, var(--md-default-fg-color) 4%, transparent) 1px, transparent 1px),
-    linear-gradient(90deg, color-mix(in srgb, var(--md-default-fg-color) 4%, transparent) 1px, transparent 1px);
-  background-size: 28px 28px;
-  mask-image: radial-gradient(ellipse 80% 70% at 50% 30%, black 20%, transparent 75%);
-  pointer-events: none;
-  opacity: 0.55;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: linear-gradient(180deg, var(--md-primary-fg-color), color-mix(in srgb, var(--gc-player) 70%, var(--md-primary-fg-color)));
 }
 
 .gc-hero > * {
@@ -230,148 +186,118 @@ body {
   align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
-  gap: 1rem;
-  margin-bottom: 1.1rem;
+  gap: 0.85rem;
+  margin-bottom: 1rem;
 }
 
 .gc-badge {
   display: inline-flex;
   align-items: center;
-  gap: 0.55rem;
-  font-family: "Sora", sans-serif;
-  font-size: 0.68rem;
-  font-weight: 600;
-  letter-spacing: 0.06em;
+  gap: 0.45rem;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 0.66rem;
+  font-weight: 650;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--md-primary-fg-color);
-  border: 1px solid color-mix(in srgb, var(--md-primary-fg-color) 28%, transparent);
-  padding: 0.4em 0.8em;
-  border-radius: 999px;
-  background: color-mix(in srgb, var(--md-primary-fg-color) 8%, transparent);
-}
-
-.gc-badge::before {
-  content: "";
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--gc-player);
-  box-shadow: 0 0 0 3px color-mix(in srgb, var(--gc-player) 22%, transparent);
+  color: var(--md-default-fg-color--light);
+  border: 1px solid var(--gc-seam);
+  padding: 0.35em 0.7em;
+  border-radius: var(--gc-radius);
+  background: color-mix(in srgb, var(--md-default-bg-color) 50%, transparent);
 }
 
 .gc-cubes {
   display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 6px 8px;
-  border-radius: 12px;
-  background: color-mix(in srgb, var(--md-default-bg-color) 55%, transparent);
-  border: 1px solid color-mix(in srgb, var(--md-default-fg-color) 8%, transparent);
+  gap: 6px;
 }
 
 .gc-cubes img {
-  width: 28px;
-  height: 28px;
+  width: 26px;
+  height: 26px;
   image-rendering: pixelated;
-  border-radius: 6px;
-  border: 1px solid color-mix(in srgb, var(--md-default-fg-color) 10%, transparent);
-  transition: transform 0.18s ease;
-}
-
-.gc-cubes img:hover {
-  transform: translateY(-3px) scale(1.08);
+  border-radius: 2px;
+  border: 1px solid var(--gc-seam);
 }
 
 .gc-brand {
-  font-family: "Sora", sans-serif;
+  font-family: "Space Grotesk", sans-serif;
   font-weight: 700;
-  font-size: clamp(2rem, 4.2vw, 2.85rem);
-  letter-spacing: -0.04em;
+  font-size: clamp(1.9rem, 3.8vw, 2.55rem);
+  letter-spacing: -0.035em;
   line-height: 1.05;
-  margin: 0 0 0.7rem;
-  color: var(--md-default-fg-color);
+  margin: 0 0 0.65rem;
 }
 
 .gc-brand span {
+  /* -cube brand accent: hull highlight, not foreign brand orange */
   color: var(--md-primary-fg-color);
 }
 
 .gc-hero-lead {
-  max-width: 58ch;
-  margin: 0 0 1.45rem;
+  max-width: 56ch;
+  margin: 0 0 1.25rem;
   color: var(--md-default-fg-color--light);
-  font-size: 1.02rem;
+  font-size: 0.98rem;
   line-height: 1.65;
 }
 
 .gc-hero-actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.7rem;
+  gap: 0.6rem;
 }
 
 .gc-btn {
   display: inline-flex;
   align-items: center;
-  gap: 0.45rem;
-  padding: 0.72rem 1.15rem;
-  border-radius: 999px;
-  font-family: "Sora", sans-serif;
+  gap: 0.4rem;
+  padding: 0.62rem 1rem;
+  font-family: "Space Grotesk", sans-serif;
   font-size: 0.78rem;
   font-weight: 650;
-  letter-spacing: -0.01em;
   text-decoration: none !important;
-  border: 1px solid transparent;
-  transition: transform 0.16s ease, background 0.16s ease, border-color 0.16s ease;
-}
-
-.gc-btn:hover {
-  transform: translateY(-1px);
+  border-radius: var(--gc-radius);
+  border: 1px solid var(--gc-seam);
+  transition: background 0.15s ease, border-color 0.15s ease;
 }
 
 .gc-btn--primary {
-  color: #fff !important;
-  background: var(--md-primary-fg-color--dark);
-  border-color: color-mix(in srgb, var(--md-primary-fg-color--dark) 80%, #000);
+  color: #0b0f14 !important;
+  background: var(--md-primary-fg-color);
+  border-color: color-mix(in srgb, var(--md-primary-fg-color) 80%, #000);
 }
 
-[data-md-color-scheme="slate"] .gc-btn--primary {
-  color: #0c1017 !important;
-  background: var(--md-primary-fg-color);
-  border-color: transparent;
+[data-md-color-scheme="default"] .gc-btn--primary {
+  color: #fff !important;
+  background: var(--md-primary-fg-color--dark);
 }
 
 .gc-btn--ghost {
   color: var(--md-default-fg-color) !important;
-  background: color-mix(in srgb, var(--md-default-bg-color) 40%, transparent);
-  border-color: color-mix(in srgb, var(--md-default-fg-color) 14%, transparent);
+  background: transparent;
 }
 
-.gc-btn--ghost:hover {
-  border-color: color-mix(in srgb, var(--md-primary-fg-color) 40%, transparent);
+.gc-btn--ghost:hover,
+.gc-btn--primary:hover {
+  border-color: color-mix(in srgb, var(--md-primary-fg-color) 50%, transparent);
 }
 
-/* Path portals */
+/* Path plates */
 .gc-split {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
-  gap: 1rem;
-  margin: 1.1rem 0 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 0.9rem;
+  margin: 1rem 0 1.75rem;
 }
 
 .gc-portal {
-  position: relative;
-  padding: 1.35rem 1.4rem 1.25rem;
+  padding: 1.2rem 1.25rem;
+  border: 1px solid var(--gc-seam);
   border-radius: var(--gc-radius);
-  background: color-mix(in srgb, var(--md-default-bg-color--light) 94%, transparent);
-  border: 1px solid color-mix(in srgb, var(--md-default-fg-color) 10%, transparent);
-  box-shadow: var(--gc-shadow-soft);
-  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
-}
-
-.gc-portal:hover {
-  transform: translateY(-3px);
-  box-shadow: var(--gc-shadow);
+  background: var(--md-default-bg-color--light);
+  box-shadow:
+    inset 1px 1px 0 rgba(255, 255, 255, 0.04),
+    inset -1px -1px 0 rgba(0, 0, 0, 0.18);
 }
 
 .gc-portal--player {
@@ -384,29 +310,21 @@ body {
 
 .gc-portal-tag {
   display: inline-block;
-  font-family: "Sora", sans-serif;
-  font-size: 0.64rem;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 0.62rem;
   font-weight: 650;
-  letter-spacing: 0.07em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
-  padding: 0.28em 0.65em;
-  margin-bottom: 0.75rem;
-  border-radius: 999px;
-}
-
-.gc-portal--player .gc-portal-tag {
-  color: var(--gc-player);
-  background: color-mix(in srgb, var(--gc-player) 12%, transparent);
-}
-
-.gc-portal--dev .gc-portal-tag {
-  color: var(--gc-dev);
-  background: color-mix(in srgb, var(--gc-dev) 12%, transparent);
+  padding: 0.22em 0.55em;
+  margin-bottom: 0.65rem;
+  border-radius: var(--gc-radius);
+  border: 1px solid var(--gc-seam);
+  color: var(--md-default-fg-color--light);
 }
 
 .gc-portal h3 {
-  margin: 0 0 0.45rem !important;
-  font-size: 1.12rem;
+  margin: 0 0 0.4rem !important;
+  font-size: 1.08rem;
 }
 
 .gc-portal p {
@@ -415,39 +333,35 @@ body {
 }
 
 .gc-portal ul {
-  margin: 0.85rem 0 0 !important;
-  padding-left: 1.1rem !important;
+  margin: 0.75rem 0 0 !important;
+  padding-left: 1.05rem !important;
 }
 
-.gc-portal li {
-  margin: 0.28rem 0;
-}
-
-/* Feature strip */
 .gc-facts {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-  gap: 0.85rem;
-  margin: 0.5rem 0 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 0.75rem;
+  margin: 0.4rem 0 1rem;
 }
 
 .gc-fact {
-  padding: 1rem 1.05rem;
-  border-radius: var(--gc-radius-sm);
-  background: color-mix(in srgb, var(--md-default-bg-color--light) 92%, transparent);
-  border: 1px solid color-mix(in srgb, var(--md-default-fg-color) 9%, transparent);
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--gc-seam);
+  border-radius: var(--gc-radius);
+  background: var(--md-default-bg-color--light);
+  box-shadow: inset 1px 1px 0 rgba(255, 255, 255, 0.03);
 }
 
 .gc-fact strong {
   display: block;
-  font-family: "Sora", sans-serif;
-  font-size: 0.86rem;
-  margin-bottom: 0.25rem;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 0.84rem;
+  margin-bottom: 0.2rem;
 }
 
 .gc-fact span {
   color: var(--md-default-fg-color--light);
-  font-size: 0.78rem;
+  font-size: 0.76rem;
   line-height: 1.45;
 }
 
@@ -457,14 +371,5 @@ body {
 }
 
 .md-footer {
-  border-top: 1px solid color-mix(in srgb, var(--md-default-fg-color) 8%, transparent);
-}
-
-@media (max-width: 720px) {
-  .gc-hero {
-    padding: 1.35rem 1.2rem;
-  }
-  .gc-brand {
-    font-size: 1.85rem;
-  }
+  border-top: 1px solid var(--gc-seam);
 }

@@ -16,8 +16,8 @@ theme:
   logo: assets/planet_earth.png
   favicon: assets/favicon.png
   font:
-    text: Plus Jakarta Sans
-    code: JetBrains Mono
+    text: DM Sans
+    code: IBM Plex Mono
   features:
     - navigation.instant
     - navigation.tracking
@@ -35,12 +35,10 @@ theme:
   icon:
     repo: fontawesome/brands/github
   palette:
-    # System preference first
     - media: "(prefers-color-scheme)"
       toggle:
         icon: lucide/sun-moon
         name: Switch to light mode
-    # Light
     - media: "(prefers-color-scheme: light)"
       scheme: default
       primary: custom
@@ -48,7 +46,6 @@ theme:
       toggle:
         icon: lucide/sun
         name: Switch to dark mode
-    # Dark
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
       primary: custom
