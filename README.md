@@ -1,31 +1,32 @@
 # Galacticube Docs
 
-Документация мода [Galacticube 2](https://github.com/Galacticube-Labs/Galacticube) для GitHub Pages.
+Public documentation for [Galacticube 2](https://github.com/Galacticube-Labs/Galacticube).
 
-**Сайт:** https://galacticube-labs.github.io/docs/
+**Site:** https://galacticube-labs.github.io/docs/
 
-## Локальный запуск
+Public pages are **English-only**.
+
+## Local
 
 ```bash
 pip install -r requirements.txt
 mkdocs serve
 ```
 
-Сборка статики:
-
 ```bash
 mkdocs build
 ```
 
-Артефакт появится в `site/`.
+Output: `site/`.
 
-## Деплой
+## Deploy
 
-При пуше в `main` workflow `.github/workflows/deploy.yml` собирает MkDocs Material и публикует на **GitHub Pages**.
+Push to `main` → `.github/workflows/deploy.yml` → GitHub Pages.
 
-В настройках репозитория: **Settings → Pages → Source = GitHub Actions**.
+Repo settings: **Pages → Source = GitHub Actions**.
 
-## Стек
+## Stack
 
 - [MkDocs](https://www.mkdocs.org/)
 - [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)
+- Theme CSS tuned to in-mod galactic map / HUD colors

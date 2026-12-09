@@ -1,37 +1,32 @@
-# Миры — обзор
+# Worlds overview
 
-Galacticube добавляет набор измерений (планеты, луны, орбитальные точки) и показывает их на галактической карте.
+Galacticube adds dimensions (planets, moons, orbital points) and lists them on the galactic map.
 
-## Группы контента
+## Content groups
 
-| Группа | Примеры |
-|--------|---------|
-| **Sol — планеты** | Меркурий, Венера, Земля (возврат), Марс, … |
-| **Sol — луны** | Луна, Фобос, Деймос, Ио, Европа, Ганимед, Каллисто, спутники Урана/Нептуна… |
-| **Пояс / карлики** | Пояс астероидов, Церера, Плутон, … |
-| **Орбита** | Earth Orbit (станция) |
-| **Дальние** | DeeDee (~92 AU) |
-| **Другие системы** | Alpha Centauri, Proxima Centauri (b / c / d) |
+| Group | Examples |
+|-------|----------|
+| **Sol — planets** | Mercury, Venus, Earth (return), Mars, … |
+| **Sol — moons** | Moon, Phobos, Deimos, Io, Europa, Ganymede, Callisto, Uranian/Neptunian moons… |
+| **Belt / dwarfs** | Asteroid belt, Ceres, Pluto, … |
+| **Orbit** | Earth Orbit (station) |
+| **Far Sol** | DeeDee (~92 AU) |
+| **Other systems** | Alpha Centauri, Proxima Centauri (b / c / d) |
 
-Список расширяется версиями мода и аддонами.
+Addons and updates extend this list.
 
-## Условия среды
+## Environments
 
-У каждого назначения свой профиль:
+Each destination has its own profile: gravity, vacuum/atmosphere, temperature, acid rain, flares, sky look.
 
-- гравитация
-- вакуум / атмосфера
-- температура, кислотный дождь, вспышки звезды
-- вид неба и солнца
+Wear the right suit — see [Suits & oxygen](../gameplay/suits.md).
 
-Без подходящего костюма выживание усложняется — см. [Скафандры](../gameplay/suits.md).
+## Structures
 
-## Структуры
-
-На многих мирах есть исследовательские структуры (станции, зонды, руины, данжи). Для поиска ванильным способом:
+Many worlds ship research structures. Locate with:
 
 ```text
 /locate structure galacticube:<id>
 ```
 
-ID конкретной структуры смотрите в датапаке мода (`data/galacticube/worldgen/structure/`).
+IDs are under `data/galacticube/worldgen/structure/` in the mod jar.

@@ -1,0 +1,196 @@
+/* Galacticube docs — match in-mod galactic map / HUD energy (not brandbook) */
+
+:root {
+  --gc-bg: #03050c;
+  --gc-panel: #040814;
+  --gc-panel-2: #0a1220;
+  --gc-border: #004477;
+  --gc-accent: #00aaff;
+  --gc-accent-dim: #0088cc;
+  --gc-glow: rgba(0, 170, 255, 0.22);
+  --gc-text: #e8eef5;
+  --gc-muted: #8a95a5;
+  --gc-route: #bb77ff;
+  --gc-here: #00ff99;
+  --gc-danger: #ff5566;
+  --gc-grid: rgba(0, 170, 255, 0.07);
+}
+
+[data-md-color-scheme="slate"] {
+  --md-default-fg-color: var(--gc-text);
+  --md-default-fg-color--light: var(--gc-muted);
+  --md-default-fg-color--lighter: #5a6575;
+  --md-default-bg-color: var(--gc-bg);
+  --md-default-bg-color--light: var(--gc-panel);
+  --md-default-bg-color--lighter: var(--gc-panel-2);
+  --md-primary-fg-color: #061018;
+  --md-primary-fg-color--light: #0a1a28;
+  --md-accent-fg-color: var(--gc-accent);
+  --md-typeset-a-color: var(--gc-accent);
+  --md-code-bg-color: #070e1a;
+  --md-code-fg-color: #b8d4ee;
+  --md-footer-bg-color: #02040a;
+  --md-footer-bg-color--dark: #010208;
+}
+
+html {
+  background: var(--gc-bg);
+}
+
+body {
+  background:
+    linear-gradient(180deg, rgba(8, 26, 56, 0.35) 0%, transparent 28%),
+    linear-gradient(0deg, rgba(20, 8, 38, 0.25) 0%, transparent 30%),
+    repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 47px,
+      var(--gc-grid) 47px,
+      var(--gc-grid) 48px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 47px,
+      var(--gc-grid) 47px,
+      var(--gc-grid) 48px
+    ),
+    var(--gc-bg) !important;
+}
+
+.md-header {
+  background: rgba(3, 5, 12, 0.92) !important;
+  border-bottom: 1px solid rgba(0, 170, 255, 0.28);
+  box-shadow: 0 0 24px var(--gc-glow);
+  backdrop-filter: blur(8px);
+}
+
+.md-tabs {
+  background: rgba(4, 8, 20, 0.95) !important;
+  border-bottom: 1px solid rgba(0, 136, 204, 0.25);
+}
+
+.md-tabs__link--active,
+.md-tabs__link:hover {
+  color: var(--gc-accent) !important;
+}
+
+.md-header__topic .md-ellipsis,
+.md-header__title {
+  font-family: "Orbitron", ui-sans-serif, system-ui, sans-serif;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+}
+
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3 {
+  font-family: "Orbitron", ui-sans-serif, system-ui, sans-serif;
+  letter-spacing: 0.03em;
+  color: var(--gc-text);
+  font-weight: 600;
+}
+
+.md-typeset h1 {
+  border-bottom: 1px solid rgba(0, 170, 255, 0.35);
+  padding-bottom: 0.35em;
+  text-shadow: 0 0 18px var(--gc-glow);
+}
+
+.md-typeset h2 {
+  border-left: 3px solid var(--gc-accent);
+  padding-left: 0.55em;
+}
+
+.md-typeset code,
+.md-typeset pre,
+.md-typeset kbd {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+.md-typeset a {
+  color: var(--gc-accent);
+}
+
+.md-typeset a:hover {
+  color: #66ccff;
+}
+
+/* Cards like map destination tiles */
+.md-typeset .grid.cards > ul > li,
+.md-typeset .grid.cards > ol > li {
+  background: rgba(4, 8, 20, 0.92);
+  border: 1px solid rgba(0, 136, 204, 0.45);
+  border-radius: 0 !important;
+  box-shadow: inset 0 0 0 1px rgba(0, 170, 255, 0.08), 0 0 20px rgba(0, 170, 255, 0.06);
+}
+
+.md-typeset .grid.cards > ul > li:hover,
+.md-typeset .grid.cards > ol > li:hover {
+  border-color: var(--gc-accent);
+  box-shadow: 0 0 28px var(--gc-glow);
+}
+
+.md-typeset .admonition,
+.md-typeset details {
+  border-radius: 0 !important;
+  border-color: rgba(0, 170, 255, 0.4);
+  background: rgba(7, 14, 26, 0.95);
+}
+
+.md-typeset .admonition.tip,
+.md-typeset details.tip {
+  border-color: rgba(0, 255, 153, 0.45);
+}
+
+.md-typeset .admonition.warning,
+.md-typeset details.warning {
+  border-color: rgba(255, 85, 102, 0.5);
+}
+
+.md-typeset table:not([class]) {
+  border: 1px solid rgba(0, 136, 204, 0.4);
+  border-radius: 0;
+  background: rgba(4, 8, 20, 0.8);
+}
+
+.md-typeset table:not([class]) th {
+  background: rgba(0, 136, 204, 0.18);
+  color: var(--gc-accent);
+  font-family: "Orbitron", sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.md-typeset table:not([class]) td {
+  border-top-color: rgba(0, 100, 150, 0.25);
+}
+
+.md-sidebar {
+  background: transparent;
+}
+
+.md-nav__link--active {
+  color: var(--gc-accent) !important;
+}
+
+.md-footer {
+  border-top: 1px solid rgba(0, 170, 255, 0.2);
+}
+
+/* Cube badge on home */
+.gc-badge {
+  display: inline-block;
+  font-family: "Orbitron", sans-serif;
+  font-size: 0.65rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gc-accent);
+  border: 1px solid rgba(0, 170, 255, 0.55);
+  padding: 0.35em 0.7em;
+  margin-bottom: 1rem;
+  background: rgba(0, 170, 255, 0.08);
+  box-shadow: 0 0 16px var(--gc-glow);
+}

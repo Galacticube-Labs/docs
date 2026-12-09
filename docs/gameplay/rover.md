@@ -1,20 +1,20 @@
-# Планетарный ровер
+# Planetary rover
 
-С версии **2.1.3** в моде есть **Planetary Rover** — управляемый LRV-подобный аппарат для поверхности.
+Since **2.1.3**, Galacticube includes a driveable **Planetary Rover** (LRV-style) for surface travel.
 
-## Возможности
+## Features
 
-- Посадка и вождение по рельефу планет/лун
-- Анимация колёс, house-style текстура атласа
-- Звуки через **GCSounds** (rover + заготовки под технику)
+- Drive across planet/moon terrain
+- Wheel animation, house-style atlas
+- Audio via **GCSounds** (rover + vehicle stubs)
 
-## Использование
+## Usage
 
-1. Создайте / получите ровер (см. рецепты в игре / JEI).
-2. Поставьте на относительно ровную поверхность.
-3. Сядьте и управляйте как транспортом (вперёд / назад / поворот — стандартные клавиши движения).
+1. Obtain the rover (recipes / JEI).
+2. Place on reasonably flat ground.
+3. Mount and drive with normal movement keys.
 
 !!! tip
-    Ровер удобен для разведки кратеров и баз, когда ракета уже посажена, а пешком далеко.
+    Useful for scouting craters and bases after the rocket is parked.
 
-Точные рецепты и ID предметов смотрите в JEI / REI после установки мода.
+Exact item IDs and recipes: JEI / REI in-game.

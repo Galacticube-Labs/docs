@@ -1,41 +1,41 @@
-# Первый полёт
+# First flight
 
-Краткий маршрут до первой посадки на другую планету.
+Short path to your first landing on another world.
 
-## 1. Подготовка
+## 1. Prep
 
-1. Соберите **ракету Mk I** (крафт / креатив).
-2. Возьмите **полный скафандр** (или подходящую броню с защитой от вакуума).
-3. Положите в инвентарь запас топлива / батарей по рецептам мода.
+1. Craft or grab **Rocket Mk I**.
+2. Wear a full **space suit** (or other vacuum-safe armor).
+3. Bring fuel / batteries per the in-game recipes.
 
-## 2. Площадка
+## 2. Pad
 
-1. Постройте твёрдую площадку **2×2**.
-2. Над ней должна быть свободна высота под модель ракеты (~6 блоков).
-3. Поставьте ракету на площадку.
+1. Build a solid **2×2** pad.
+2. Keep roughly **6 blocks** of clear air above it.
+3. Place the rocket on the pad.
 
-## 3. Запуск
+## 3. Launch
 
-1. **ПКМ** по ракете — сесть.
-2. Откройте интерфейс ракеты, убедитесь что топливо/условия позволяют старт.
-3. Запустите полёт (**G** по умолчанию, если не переназначено).
-4. Дождитесь обратного отсчёта и анимации подъёма.
+1. **Right-click** the rocket body to sit.
+2. Check fuel in the rocket UI.
+3. Launch (**G** by default unless rebound).
+4. Wait for the countdown and ascent.
 
-## 4. Выбор цели
+## 4. Destination
 
-Откроется **галактическая карта**:
+The **galactic map** opens:
 
-1. Выберите систему (Sol и другие).
-2. Выберите планету или луну.
-3. Подтвердите полёт.
+1. Pick a system (Sol and others).
+2. Pick a planet or moon.
+3. Confirm the flight.
 
-После загрузки измерения вы окажетесь у точки посадки.
+You arrive near the landing point after the dimension loads.
 
-## 5. На поверхности
+## 5. On the surface
 
-- Следите за **кислородом** и **энергией** в HUD.
-- Без шлема в вакууме кислород падает быстро.
-- Для возврата используйте ракету снова или предметы возврата (капсула / логистика мода).
+- Watch **oxygen** and **energy** on the HUD.
+- Without a helmet in vacuum, oxygen drops fast.
+- Return with the rocket or return items from the mod.
 
-!!! tip "Совет"
-    Для первой вылазки удобна **Луна** или **Earth Orbit** — короче путь и проще ориентироваться на карте.
+!!! tip
+    **Moon** or **Earth Orbit** are good first targets — short hops and easy map orientation.

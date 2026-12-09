@@ -1,59 +1,61 @@
 # Galacticube Docs
 
-**Galacticube 2** — мод космических путешествий для Minecraft **1.20.1** (Fabric и Forge).
+<p class="gc-badge">MC 1.20.1 · Fabric + Forge · v2.1.3</p>
 
-Стройте ракеты, летайте по Солнечной системе и за её пределы, выживайте в вакууме и экстремальных условиях, исследуйте луны и экзопланеты.
+**Galacticube 2** is a space-travel mod for Minecraft **1.20.1** (Fabric and Forge).
+
+Build rockets, fly the Sol system and beyond, survive vacuum and extreme worlds, explore moons and exoplanets.
 
 <div class="grid cards" markdown>
 
--   :rocket: **Быстрый старт**
+-   :rocket: **Quick start**
 
     ---
 
-    Установите мод и совершите первый полёт за несколько минут
+    Install the mod and make your first flight in minutes
 
-    [:octicons-arrow-right-24: Установка](getting-started/install.md)
+    [:octicons-arrow-right-24: Install](getting-started/install.md)
 
--   :material-rocket-launch: **Ракеты Mk I–IV**
-
-    ---
-
-    От орбитальной Scout до межзвёздной Starliner
-
-    [:octicons-arrow-right-24: Ракеты](gameplay/rockets.md)
-
--   :material-earth: **Миры**
+-   :material-rocket-launch: **Rockets Mk I–IV**
 
     ---
 
-    Планеты, луны и далёкие системы на галактической карте
+    From orbital Scout to interstellar Starliner
 
-    [:octicons-arrow-right-24: Обзор миров](worlds/overview.md)
+    [:octicons-arrow-right-24: Rockets](gameplay/rockets.md)
+
+-   :material-earth: **Worlds**
+
+    ---
+
+    Planets, moons, and distant systems on the galactic map
+
+    [:octicons-arrow-right-24: Worlds](worlds/overview.md)
 
 -   :material-puzzle: **Addon API**
 
     ---
 
-    Добавляйте свои системы, планеты и события
+    Register your own systems, planets, and events
 
     [:octicons-arrow-right-24: API](addon/overview.md)
 
 </div>
 
-## Актуальная версия
+## Current version
 
 | | |
 |---|---|
-| Версия мода | **2.1.3** |
+| Mod version | **2.1.3** |
 | Minecraft | **1.20.1** |
-| Загрузчики | Fabric + Forge |
-| Лицензия | [CC-BY-NC-ND-4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
+| Loaders | Fabric + Forge |
+| License | [CC-BY-NC-ND-4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) |
 
-## Ссылки
+## Links
 
-- [Репозиторий мода](https://github.com/Galacticube-Labs/Galacticube)
+- [Mod repository](https://github.com/Galacticube-Labs/Galacticube)
 - [Modrinth](https://modrinth.com/mod/galacticube)
-- [Организация Galacticube-Labs](https://github.com/Galacticube-Labs)
+- [Galacticube-Labs org](https://github.com/Galacticube-Labs)
 
-!!! tip "Мультиплеер"
-    Galacticube нужен **и на клиенте, и на выделенном сервере**.
+!!! tip "Multiplayer"
+    Galacticube is required on **both client and dedicated server**.

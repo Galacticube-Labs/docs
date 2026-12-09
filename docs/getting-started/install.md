@@ -1,49 +1,47 @@
-# Установка
+# Install
 
-## Требования
+## Requirements
 
 - Minecraft **1.20.1**
 - **Java 17+**
-- Один из загрузчиков:
+- One loader:
     - [Fabric Loader](https://fabricmc.net/) ≥ 0.15.11 + [Fabric API](https://modrinth.com/mod/fabric-api)
-    - **Forge** 1.20.1 (сборка `galacticube-forge-*.jar`)
+    - **Forge** 1.20.1 (use `galacticube-forge-*.jar`)
 
 ## Fabric
 
-1. Установите Fabric Loader для 1.20.1.
-2. Положите в `mods/`:
+1. Install Fabric Loader for 1.20.1.
+2. Put into `mods/`:
     - `fabric-api-*.jar`
-    - `galacticube-fabric-<версия>.jar`
-3. Запустите игру.
+    - `galacticube-fabric-<version>.jar`
+3. Launch the game.
 
-Скачать релиз: [Modrinth](https://modrinth.com/mod/galacticube) или [GitHub Releases](https://github.com/Galacticube-Labs/Galacticube/releases).
+Downloads: [Modrinth](https://modrinth.com/mod/galacticube) or [GitHub Releases](https://github.com/Galacticube-Labs/Galacticube/releases).
 
 ## Forge
 
-1. Установите Forge 1.20.1.
-2. Положите в `mods/` только `galacticube-forge-<версия>.jar` (не Fabric-jar).
-3. Запустите игру.
+1. Install Forge 1.20.1.
+2. Put only `galacticube-forge-<version>.jar` into `mods/` (not the Fabric jar).
+3. Launch the game.
 
-!!! warning "Не смешивайте jar"
-    Fabric- и Forge-сборки **не взаимозаменяемы**. В профиле должен лежать jar своего загрузчика.
+!!! warning "Do not mix jars"
+    Fabric and Forge builds are **not interchangeable**. Use the jar for your loader.
 
-## Выделенный сервер
+## Dedicated server
 
-На сервер ставятся те же зависимости и тот же jar, что и у клиентов.
+Install the same dependencies and the same jar as clients.
 
-| Загрузчик | Что ставить на сервер |
-|-----------|------------------------|
+| Loader | Server jars |
+|--------|-------------|
 | Fabric | Fabric API + `galacticube-fabric-*.jar` |
 | Forge | `galacticube-forge-*.jar` |
 
-Версия мода у всех игроков должна совпадать с сервером.
+Everyone must use the same mod version.
 
-## Проверка
+## Sanity check
 
-После входа в мир:
+1. In creative, find **Orbital Rocket Mk I**.
+2. Open advancements — a Galacticube tree should appear.
+3. Board a rocket / open the map UI.
 
-1. В креативе найдите блок **Орбитальная ракета Mk I**.
-2. Откройте достижения — должна появиться ветка Galacticube.
-3. Нажмите клавишу карты / откройте ракету — должна работать галактическая карта.
-
-Если мод не загрузился — смотрите `logs/latest.log` на строки `galacticube`.
+If the mod fails to load, search `logs/latest.log` for `galacticube`.

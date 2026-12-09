@@ -1,25 +1,25 @@
 # Changelog
 
-Краткая лента. Полный журнал — в репозитории мода: [`CHANGELOG.md`](https://github.com/Galacticube-Labs/Galacticube/blob/main/CHANGELOG.md).
+Short highlights. Full log: [`CHANGELOG.md`](https://github.com/Galacticube-Labs/Galacticube/blob/main/CHANGELOG.md) in the mod repo.
 
 ## 2.1.3 — Planetary Rover & weather
 
-- Планетарный ровер (LRV), звуки GCSounds
-- Снег только на Земле / Плутоне / Тритоне
-- Fix: Reset View на галактической карте
+- Planetary rover (LRV) + GCSounds
+- Snow only on Earth / Pluto / Triton
+- Galactic map Reset View layout fix
 
 ## 2.1.2 — House-style textures
 
-- Блоки миров в house-style hand grids
-- Иконки карты — opaque `v3d_bevel` кубы
-- Биом `mars_ice_spikes`
+- World block textures → house-style hand grids
+- Map icons → opaque `v3d_bevel` cubes
+- `mars_ice_spikes` biome
 
 ## 2.1 — Alpha Centauri & Proxima
 
-- Система Proxima (b / c / d), вспышки, структуры
-- Усиление Alpha Centauri
-- Локальный tint звезды при подъёме ракеты
+- Proxima system (b / c / d), flares, structures
+- Alpha Centauri upgrades
+- Local host-star tint on rocket ascent
 
-## 2.0.x — расширение Sol
+## 2.0.x — Sol expansion
 
-Крупные вехи: луны Юпитера/Урана/Нептуна, Церера, DeeDee, глобальные руды, Ship Constructor и др. — см. полный changelog в репозитории.
+Jovian / Uranian / Neptunian moons, Ceres, DeeDee, global ores, Ship Constructor, and more — see the full changelog.

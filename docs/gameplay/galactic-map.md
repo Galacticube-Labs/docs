@@ -1,23 +1,23 @@
-# Галактическая карта
+# Galactic map
 
-Карта открывается из полёта ракеты (и связанных экранов назначения). На ней — системы, планеты, луны и служебные точки (например Earth Orbit).
+Opens during rocket flight (and related destination screens). Shows systems, planets, moons, and service points such as Earth Orbit.
 
-## Навигация
+## Navigation
 
-- **Перетаскивание** — сдвиг вида.
-- **Колесо** — масштаб.
-- **Reset View** — сброс камеры (не перекрывает подписи планет).
-- Клик по телу — карточка / подтверждение полёта.
+- **Drag** — pan
+- **Scroll** — zoom
+- **Reset View** — camera reset (does not cover planet labels)
+- Click a body — card / confirm flight
 
-## Иконки назначений
+## Destination icons
 
-Иконки тел на карте — **непрозрачные 16×16 кубы** в стиле Galacticube (`v3d_bevel`).
+Map icons are **opaque 16×16 cubes** in Galacticube house style (`v3d_bevel`).
 
-!!! info "Исключение"
-    **Earth Orbit** (`orbital_station`) — силуэт станции с прозрачностью, повёрнут ~45°.
+!!! info "Exception"
+    **Earth Orbit** (`orbital_station`) uses a station silhouette with alpha, rotated ~45°.
 
-## Системы
+## Systems
 
-Помимо Солнца доступны дополнительные системы (в т.ч. Alpha Centauri / Proxima и дальние объекты вроде DeeDee) — полный список на вкладке [Миры](../worlds/overview.md).
+Besides Sol you will see extra systems (Alpha Centauri / Proxima, far objects like DeeDee, …). Full overview: [Worlds](../worlds/overview.md).
 
-Аддоны могут регистрировать свои системы через [Addon API](../addon/overview.md).
+Addons can register systems via the [Addon API](../addon/overview.md).

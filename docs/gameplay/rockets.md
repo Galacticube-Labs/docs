@@ -1,40 +1,46 @@
-# Ракеты
+# Rockets
 
-Galacticube использует **entity-модель** ракеты (не «коробку» из блоков) с отдельным скином на каждый тир.
+Galacticube rockets use an **entity model** (not a stack of block cubes) with a per-tier 128² skin.
 
-## Линейка Mk
+## Mk lineup
 
-| Тир | Блок | Роль |
-|-----|------|------|
-| **Mk I** Scout | Орбитальная ракета | Ближние цели, старт карьеры |
-| **Mk II** Ranger | Планетарная | Дальше по системе, усиленная конструкция |
-| **Mk III** Hauler | Экспедиционная | Тяжёлые маршруты / грузовая эстетика |
-| **Mk IV** Starliner | Межзвёздная | Межсистемные полёты |
+| Tier | Block | Role |
+|------|-------|------|
+| **Mk I** Scout | Orbital rocket | Nearby destinations, early game |
+| **Mk II** Ranger | Planetary | Deeper Sol routes |
+| **Mk III** Hauler | Explorer | Heavy / expedition routes |
+| **Mk IV** Starliner | Interstellar | Inter-system travel |
 
-!!! note "Классическая ракета"
-    В моде остаётся **Classic Lunar Rocket** со старым block-model видом (legacy).
+!!! note "Classic rocket"
+    **Classic Lunar Rocket** keeps the old block-model look (legacy).
 
-## Управление
+## Controls
 
-| Действие | По умолчанию |
-|----------|----------------|
-| Сесть | ПКМ по ракете |
-| Запуск | **G** |
-| Выйти | Shift |
-| Карта назначения | после старта / UI ракеты |
+| Action | Default |
+|--------|---------|
+| Sit | Right-click rocket (full tall hitbox) |
+| Launch | **G** |
+| Dismount | Shift |
+| Destination map | After launch / rocket UI |
 
-Точные бинды можно переназначить в настройках управления Minecraft.
+Rebind keys in Minecraft controls if needed.
 
-## Размещение
+## Placement
 
-- Площадка **2×2** твёрдых блоков.
-- Центр модели совпадает с углом footprint 2×2.
-- Не ставьте ракету вплотную к потолку — нужна высота под модель.
+- Solid **2×2** pad under the footprint.
+- Model is centered on that 2×2.
+- Leave vertical clearance for the mesh (~6 blocks).
 
-## Текстуры и модель
+## Collision & interaction
 
-- 3D: `GalacticubeRocketModel` (тиры 1–4).
-- Скины: `assets/galacticube/textures/entity/rocket/tier_*_rocket.png` (128×128).
-- Предметы в инвентаре рисуются через builtin entity renderer.
+A single invisible **hitbox entity** (2×2×5.5) covers the body so you can:
 
-Блочные материалы (`rocket_hull`, accents Mk1–4 и т.д.) используются в JSON-моделях / частицах и крафте деталей.
+- walk into a solid rocket volume (no phasing through),
+- right-click anywhere on the tall body to sit / open fuel UI,
+- break the rocket by attacking the body.
+
+## Art pipeline
+
+- Mesh: `GalacticubeRocketModel` (tiers 1–4)
+- Skins: `textures/entity/rocket/tier_*_rocket.png`
+- Inventory items use the builtin entity renderer

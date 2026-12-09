@@ -1,15 +1,15 @@
-# Addon API — обзор
+# Addon API overview
 
-Galacticube предоставляет entrypoint **`galacticube:addon`**, чтобы сторонние моды добавляли системы, планеты и реакции на прибытие.
+Galacticube exposes the **`galacticube:addon`** entrypoint so other mods can add systems, planets, and arrival logic.
 
-## Возможности
+## Capabilities
 
-- Регистрация **солнечных систем** и объектов галактики
-- Регистрация **назначений** (измерение + гравитация + среда)
-- Колбэки: прибытие, тик на планете, инициализация галактики
-- Отображение на **галактической карте** (иконка + lang-ключи)
+- Register **solar systems** and galaxy objects
+- Register **destinations** (dimension + gravity + environment)
+- Callbacks: arrive, planet tick, galaxy init
+- Show up on the **galactic map** (icon + lang keys)
 
-## Минимальный `fabric.mod.json`
+## Minimal `fabric.mod.json`
 
 ```json
 {
@@ -22,19 +22,19 @@ Galacticube предоставляет entrypoint **`galacticube:addon`**, чт�
 }
 ```
 
-Класс аддона реализует `GalacticubeAddon.onInitialize(GalacticubeApi api)` и вызывается **до** заморозки реестров.
+Implement `GalacticubeAddon.onInitialize(GalacticubeApi api)` — runs **before** registries freeze.
 
 ## Datapack
 
-Для каждого мира назначения нужны:
+Each destination world needs:
 
 - `data/<ns>/dimension/<path>.json`
 - `data/<ns>/dimension_type/<path>.json`
 
-Если измерение не загрузилось, Galacticube пишет ошибку в лог при старте сервера.
+If the world fails to load, Galacticube logs an error at server start.
 
-## Сборка
+## Shipping jars
 
-Публикуйте **remap**-jar из `build/libs/` (intermediary), не `build/devlibs/`.
+Publish the **remapped** jar from `build/libs/` (intermediary), not `build/devlibs/`.
 
-Полный справочник: [API](api.md).
+Full reference: [API reference](api.md).

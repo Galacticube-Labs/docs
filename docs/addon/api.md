@@ -1,6 +1,6 @@
-# Справочник Addon API
+# Addon API reference
 
-Актуально для линейки **2.1.x**. Исходный черновик также лежит в репозитории мода: `docs/ADDON_API.md`.
+Valid for the **2.1.x** line. Upstream notes also live in the mod repo as `docs/ADDON_API.md`.
 
 ## Entrypoint
 
@@ -13,14 +13,14 @@
 }
 ```
 
-`GalacticubeAddon.onInitialize(GalacticubeApi api)` — **до** freeze реестров.
+`GalacticubeAddon.onInitialize(GalacticubeApi api)` runs **before** registry freeze.
 
-## Система + планета
+## System + planet
 
 ```java
 var sys = new SolarSystem(id("mysys"), StarType.G, 0xFFFFD700, 1f, 1f)
     .withSortOrder(50)
-    .withCompanion(null) // или id соседней системы (двойная звезда)
+    .withCompanion(null) // or sibling system id for binaries
     .withDisplayKeys(
         "gui.mymod.system.mysys",
         "gui.mymod.system.mysys_short",
@@ -40,35 +40,35 @@ api.destinations().register(Destination.of(id("myplanet"), MY_WORLD, 4, true)
         .withMildNightCold(true)));
 ```
 
-## Lang
+## Lang defaults
 
-Если display keys не заданы, по умолчанию:
+If display keys are omitted:
 
 - `gui.galacticube.system.<path>`
 - `gui.galacticube.system.<path>_short`
 - `gui.galacticube.system.<path>_header`
 
-## События
+## Events
 
-| Callback | Когда |
-|----------|--------|
-| `PlanetArriveCallback` | После прибытия ракеты |
-| `PlanetTickCallback` | Каждый тик в зарегистрированном мире |
-| `GalaxyInitCallback` | Инициализация галактики |
-| `SystemRegisterCallback` | Регистрация системы |
-| `PlanetRegisterCallback` | Регистрация планеты/объекта |
+| Callback | When |
+|----------|------|
+| `PlanetArriveCallback` | After rocket arrival |
+| `PlanetTickCallback` | Each tick in a registered world |
+| `GalaxyInitCallback` | Galaxy init |
+| `SystemRegisterCallback` | System registered |
+| `PlanetRegisterCallback` | Planet/object registered |
 
-## Иконки на карте
+## Map icons
 
-Для GUI-назначений Galacticube ожидает **непрозрачный 16×16 куб** (стиль `v3d_bevel`), кроме особых случаев вроде орбитальной станции.
+Prefer **opaque 16×16 `v3d_bevel` cubes**. Earth Orbit-style silhouettes are special-cased.
 
-## Datapack миров
+## World datapack
 
-Обязательно:
+Required:
 
 - `data/<ns>/dimension/<path>.json`
 - `data/<ns>/dimension_type/<path>.json`
 
-## Публикация jar
+## Publish
 
-Используйте `build/libs/*.jar` (intermediary remap), **не** `build/devlibs/`.
+Ship `build/libs/*.jar` (intermediary remap), **not** `build/devlibs/`.

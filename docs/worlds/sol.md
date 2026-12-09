@@ -1,31 +1,31 @@
-# Система Солнца
+# Sol system
 
-Базовая система для старта. Ниже — ориентиры, не полный энциклопедический список блоков.
+Home system for early play. Highlights only — not a full block encyclopedia.
 
-## Земля и орбита
+## Earth & orbit
 
-- **Земля (Overworld)** — точка возврата.
-- **Earth Orbit** — орбитальная станция на карте (особая иконка, не куб).
+- **Earth (Overworld)** — return point
+- **Earth Orbit** — station marker on the map (special non-cube icon)
 
-## Внутренние планеты
+## Inner planets
 
-| Тело | Заметки |
-|------|---------|
-| Меркурий | Экстремальный рельеф, жар у дневной стороны |
-| Венера | Плотная атмосфера, кислотный дождь, жара |
-| Марс | Пыль, каньоны, редкие ледяные шипы, спутники Фобос/Деймос |
-| Луна | Вакуум, низкая гравитация, кратеры, данж |
+| Body | Notes |
+|------|-------|
+| Mercury | Harsh relief, day-side heat |
+| Venus | Dense air, acid rain, heat |
+| Mars | Dust, canyons, rare ice spikes; Phobos / Deimos |
+| Moon | Vacuum, low gravity, craters, dungeon |
 
-## Газовые гиганты и луны
+## Gas giants & moons
 
-Полёты идут на **спутники** (Ио, Европа, Ганимед, Каллисто, луны Урана и Нептуна — Triton, Nereid и др.). У каждого свой рельеф, руды и исследовательские постройки.
+Travel targets the **moons** (Io, Europa, Ganymede, Callisto, Uranian and Neptunian moons such as Triton and Nereid). Each has unique crust, ores, and research builds.
 
-## Пояс и окраины
+## Belt & outer Sol
 
-- **Пояс астероидов** — отдельная точка на карте.
-- **Церера** — соли Occator, лёд, геостанция.
-- **Плутон** и дальние тела — холод, тёмный космос.
-- **DeeDee** — очень далёкий объект (~92 AU).
+- **Asteroid belt** — map destination
+- **Ceres** — Occator salts, ice, geo station
+- **Pluto** and outer bodies — cold, dark sky
+- **DeeDee** — very distant (~92 AU)
 
 !!! tip
-    Для сюжетных веток смотрите дерево достижений Galacticube — многие миры привязаны к advancement’ам посещения.
+    Advancement tree visit goals track many of these bodies.

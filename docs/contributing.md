@@ -1,42 +1,38 @@
-# Вклад в проект
+# Contributing
 
-## Репозитории
+## Repositories
 
-| Репозиторий | Назначение |
-|-------------|------------|
-| [Galacticube-Labs/Galacticube](https://github.com/Galacticube-Labs/Galacticube) | Код мода (Fabric + Forge) |
-| [Galacticube-Labs/docs](https://github.com/Galacticube-Labs/docs) | Эта документация |
+| Repo | Purpose |
+|------|---------|
+| [Galacticube-Labs/Galacticube](https://github.com/Galacticube-Labs/Galacticube) | Mod code (Fabric + Forge) |
+| [Galacticube-Labs/docs](https://github.com/Galacticube-Labs/docs) | This documentation site |
 
-## Документация
+## Language
 
-1. Форкните / клонируйте `docs`.
-2. Установите зависимости:
+**Public materials are English-only** (docs site, Modrinth blurbs, public READMEs). In-game `ru_ru.json` (and other locales) remains fine for players.
 
-    ```bash
-    pip install -r requirements.txt
-    ```
+## Docs workflow
 
-3. Локальный предпросмотр:
+```bash
+pip install -r requirements.txt
+mkdocs serve
+```
 
-    ```bash
-    mkdocs serve
-    ```
+Open http://127.0.0.1:8000/ — edit Markdown under `docs/`, PR to `main`.
 
-    Откройте http://127.0.0.1:8000/
+GitHub Actions builds MkDocs Material and deploys to Pages.
 
-4. Правьте Markdown в `docs/`, отправьте PR в `main`.
+## Visual style for this site
 
-Сайт собирается GitHub Actions и публикуется на GitHub Pages.
+Match **in-mod** UI energy (dark space HUD / galactic map cyan `#00AAFF`), not the outdated brand book under `docs/brandbook/`.
 
-## Код мода
+## Mod code
 
-- Сборка Fabric: `./gradlew.bat build` в корне.
-- Сборка Forge: `./gradlew.bat build` в `forge/`.
-- Не коммитьте секреты и локальные профили лаунчера.
+- Fabric: `./gradlew.bat build` at repo root
+- Forge: `./gradlew.bat build` in `forge/`
+- Do not commit secrets or launcher profiles
 
-## Стиль текстур
+## Textures
 
-- **Блоки** — hand-grid house style (`texture_drafts/mars`, `moon`, …).
-- **Иконки карты** — opaque 16×16 `v3d_bevel` кубы (кроме Earth Orbit).
-
-Подробности — в `.cursor/rules` репозитория мода.
+- **Blocks** — hand-grid house style (`texture_drafts/mars`, `moon`, …)
+- **Map icons** — opaque 16×16 `v3d_bevel` cubes (except Earth Orbit)

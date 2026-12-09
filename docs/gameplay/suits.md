@@ -1,34 +1,34 @@
-# Скафандры и кислород
+# Suits & oxygen
 
-На большинстве внеземных миров без защиты персонаж теряет **кислород**, а оборудование — **энергию**.
+Most off-world destinations drain **oxygen** without protection and **energy** for suit systems.
 
 ## HUD
 
-| Индикатор | Где | Смысл |
-|-----------|-----|--------|
-| Кислород | обычно слева сверху | Дыхание в вакууме / ядовитой среде |
-| Энергия | обычно справа сверху | Питание костюма / систем |
+| Meter | Meaning |
+|-------|---------|
+| Oxygen | Breathing in vacuum / hostile air |
+| Energy | Suit / system power |
 
-В креативе HUD скрыт.
+Hidden in creative.
 
-## Эффекты
+## Failure modes
 
-- **Нет кислорода** → периодический урон.
-- **Нет энергии** → сильный Mining Fatigue (затруднена добыча).
+- **No oxygen** → periodic damage
+- **No energy** → heavy Mining Fatigue
 
-## Костюмы
+## Suit lines
 
-В моде несколько линеек защиты (скафандр, лунная броня, thermal / cryo / acid / flight / cosmic и др.). Выбирайте комплект под среду:
+Several armor lines exist (standard suit, lunar armor, thermal / cryo / acid / flight / cosmic, …). Match the environment:
 
-| Среда | Что важно |
-|-------|-----------|
-| Вакуум (Луна, большинство лун) | Герметичный шлем + комплект |
-| Холод / Absolute Zero | Cryo / обогрев |
-| Жара / вспышки (Proxima и др.) | Thermal |
-| Кислотный дождь (Венера) | Acid-линейка |
+| Environment | Prefer |
+|-------------|--------|
+| Vacuum (Moon, most moons) | Sealed helmet + full set |
+| Extreme cold / Absolute Zero | Cryo / heaters |
+| Heat / stellar flares (Proxima, …) | Thermal |
+| Acid rain (Venus) | Acid line |
 
-Крафт-гайды по частям костюмов лежат в репозитории: `docs/craft_guides/`.
+Craft guide images live in the mod repo under `docs/craft_guides/`.
 
-## Кислород и энергия на сервере
+## Multiplayer
 
-Логика считается на сервере. Клиент только отображает HUD — читы на стороне клиента кислород не спасут.
+Oxygen and energy are **server-authoritative**. Client HUD only displays state.
